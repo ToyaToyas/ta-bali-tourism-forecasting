@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (Macro),Recall (Macro),F1-Score (Macro)
+MLP,0.9805,0.8426,0.8356,0.839
+Simple RNN,0.9663,0.7361,0.8694,0.7863
+LSTM,0.9794,0.8172,0.8916,0.8501

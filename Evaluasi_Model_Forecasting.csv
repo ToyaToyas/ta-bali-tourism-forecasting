@@ -1,0 +1,4 @@
+Model,RMSE_Sentimen,MAPE_Sentimen (%),MASE_Sentimen,RMSE_Volume,MAPE_Volume (%),MASE_Volume
+MLP,0.0813,6.79,1.1683,21.08,35.04,1.0402
+Simple RNN,0.0833,6.63,1.1419,24.72,38.4,1.1111
+Multivariate Stacked LSTM,0.0829,6.42,1.1283,25.49,34.35,1.1864
